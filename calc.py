@@ -1,4 +1,4 @@
-from enemies import Enemy, ENEMIES
+from enemies import Enemy, Location, LOCATIONS, ENEMIES
 from items import ITEM_VALUES
 
 def avg_gold_per_kill(enemy: Enemy) -> float:
@@ -15,5 +15,7 @@ def gold_per_minute(enemy: Enemy, kill_time_seconds: float) -> float:
     return gpk * kills_per_min
 
 if __name__ == "__main__":
-    for enemy in Enemy:
-        print(f"{enemy.value}: {gold_per_minute(enemy, 1.0):.1f} GPM (at 1s/kill)")
+    for location in Location:
+        print(f"\n=== {location.value} ===")
+        for enemy in LOCATIONS[location]:
+            print(f"  {enemy.value}: {gold_per_minute(enemy, 1.0):.1f} GPM (at 1s/kill)")

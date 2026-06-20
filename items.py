@@ -10,6 +10,8 @@ class Item(Enum):
     BODY_RUNE = "body_rune"
     RAW_SHRIMP = "raw_shrimp"
     RAW_SARDINE = "raw_sardine"
+    GP = "gp"
+    POTATO = "potato"
 
 ITEM_VALUES = {
     Item.FEATHER: 15,
@@ -21,4 +23,6 @@ ITEM_VALUES = {
     Item.BODY_RUNE: 3,
     Item.RAW_SHRIMP: 2,
     Item.RAW_SARDINE: 3,
+    Item.GP: 1,
+    Item.POTATO: 0,  # TODO: set gold value
 }
