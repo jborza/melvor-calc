@@ -6,7 +6,7 @@ import pytesseract
 from PIL import Image
 
 from items import Item, ITEM_VALUES
-from enemies import ITEM, AVERAGE
+from enemies import ITEM, AVERAGE, LOCATION, TTK, DROPS
 
 
 # --- Image preprocessing ---
@@ -258,7 +258,9 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
         print("# Add to Item enum in items.py:")
         for ikey, ival in item_entries:
             print(f"    {ikey} = \"{ival}\"")
-        print()
+    else:
+        print("# (all items already in Item enum)")
+    print()
 
     val_entries = []
     for d in drops:
@@ -273,7 +275,9 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
         print("# Add to ITEM_VALUES in items.py:")
         for ikey in val_entries:
             print(f"    Item.{ikey}: 0,  # TODO: set gold value")
-        print()
+    else:
+        print("# (all items already have values in ITEM_VALUES)")
+    print()
 
     ekey = to_enum_key(enemy_name)
     eval_ = to_snake(enemy_name)
@@ -282,11 +286,15 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
     print()
 
     print(f"# Add to ENEMIES dict in enemies.py:")
-    print(f"    {ekey}: [")
+    print(f"    Enemy.{ekey}: {{")
+    print(f"        LOCATION: ...,  # TODO: e.g. Location.FARM")
+    print(f"        TTK: 1.0,  # TODO: seconds per kill")
+    print(f"        DROPS: [")
     for d in drops:
         ikey = to_enum_key(d[ITEM])
-        print(f"        {{{ITEM}: Item.{ikey}, {AVERAGE}: {d[AVERAGE]}}},")
-    print(f"    ],")
+        print(f"            {{ITEM: Item.{ikey}, AVERAGE: {d[AVERAGE]}}},")
+    print(f"        ],")
+    print(f"    }},")
 
     print()
     print("--- end ---")
