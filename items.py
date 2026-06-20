@@ -24,6 +24,16 @@ class Item(Enum):
     NORMAL_SHORTBOW = "normal_shortbow"
     SLINGSHOT = "slingshot"
     OAK_SHORTBOW = "oak_shortbow"
+    SOURWEED_SEEDS = "sourweed_seeds"
+    MANTALYME_SEEDS = "mantalyme_seeds"
+    SWEETCORN_SEEDS = "sweetcorn_seeds"
+    STRAWBERRY_SEEDS = "strawberry_seeds"
+    WATERMELON_SEEDS = "watermelon_seeds"
+    COMPOST = "compost"
+    OAK_TREE_SEEDS = "oak_tree_seeds"
+    SNAPE_GRASS_SEEDS = "snape_grass_seeds"
+    HEADLESS_ARROWS = "headless_arrows"
+    J_FEATHERS = "j_feathers"
 
 ITEM_VALUES = {
     Item.FEATHER: 2,
@@ -32,7 +42,7 @@ ITEM_VALUES = {
     Item.LEATHER: 50,
     Item.RAW_BEEF: 5,
     Item.WATER_RUNE: 4,
-    Item.BODY_RUNE: 3,
+    Item.BODY_RUNE: 4,
     Item.RAW_SHRIMP: 2,
     Item.RAW_SARDINE: 3,
     Item.GP: 1,
@@ -48,4 +58,21 @@ ITEM_VALUES = {
     Item.NORMAL_SHORTBOW: 5,
     Item.SLINGSHOT: 15,
     Item.OAK_SHORTBOW: 0,  # TODO: set gold value
+    Item.SOURWEED_SEEDS: 1,
+    Item.MANTALYME_SEEDS: 2,
+    Item.SWEETCORN_SEEDS: 3,
+    Item.STRAWBERRY_SEEDS: 4,
+    Item.WATERMELON_SEEDS: 5,
+    Item.COMPOST: 1,
+    Item.OAK_TREE_SEEDS: 10,
+    Item.SOURWEED_SEEDS: 0,  
+    Item.MANTALYME_SEEDS: 0,  
+    Item.SWEETCORN_SEEDS: 30,  
+    Item.STRAWBERRY_SEEDS: 0,  
+    Item.WATERMELON_SEEDS: 0,  
+    Item.COMPOST: 0,  
+    Item.OAK_TREE_SEEDS: 0,  
+    Item.SNAPE_GRASS_SEEDS: 0,  
+    Item.HEADLESS_ARROWS: 1,  
+    Item.J_FEATHERS: 0,  
 }
