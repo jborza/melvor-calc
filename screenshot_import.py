@@ -6,6 +6,7 @@ import pytesseract
 from PIL import Image
 
 from items import Item, ITEM_VALUES
+from enemies import ITEM, AVERAGE
 
 
 # --- Image preprocessing ---
@@ -123,7 +124,7 @@ def _parse_match(groups: tuple[str, ...], fields: list[str]) -> dict | None:
     chance_str = result.get("chance")
     chance = parse_chance(chance_str) if chance_str else 1.0
     average = ((min_qty + max_qty) / 2) * min(chance, 1.0)
-    return {"item": name, "average": average}
+    return {ITEM: name, AVERAGE: average}
 
 
 # These patterns include the item name (so they match the standard colon format)
@@ -199,7 +200,7 @@ def parse_drop_line(line: str, default_chance: float | None = 1.0) -> dict | Non
 
         chance = default_chance if default_chance is not None else 1.0
         average = ((min_qty + max_qty) / 2) * min(chance, 1.0)
-        return {"item": name, "average": average}
+    return {ITEM: name, AVERAGE: average}
 
     # Try colon/space-separated patterns
     for has_chance, pattern, fields in COLON_PATTERNS:
@@ -245,8 +246,8 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
 
     item_entries = []
     for d in drops:
-        ikey = to_enum_key(d["item"])
-        ival = to_snake(d["item"])
+        ikey = to_enum_key(d[ITEM])
+        ival = to_snake(d[ITEM])
         exists = ikey in Item.__members__
         if not exists:
             item_entries.append((ikey, ival))
@@ -261,7 +262,7 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
 
     val_entries = []
     for d in drops:
-        ikey = to_enum_key(d["item"])
+        ikey = to_enum_key(d[ITEM])
         if ikey in Item.__members__:
             if Item[ikey] not in ITEM_VALUES:
                 val_entries.append(ikey)
@@ -283,8 +284,8 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
     print(f"# Add to ENEMIES dict in enemies.py:")
     print(f"    {ekey}: [")
     for d in drops:
-        ikey = to_enum_key(d["item"])
-        print(f"        {{\"item\": Item.{ikey}, \"average\": {d['average']}}},")
+        ikey = to_enum_key(d[ITEM])
+        print(f"        {{{ITEM}: Item.{ikey}, {AVERAGE}: {d[AVERAGE]}}},")
     print(f"    ],")
 
     print()

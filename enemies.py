@@ -2,6 +2,13 @@ from enum import Enum
 
 from items import Item
 
+LOCATION = "location"
+TTK = "ttk"
+DROPS = "drops"
+ITEM = "item"
+AVERAGE = "average"
+
+
 class Location(Enum):
     FARM = "farm"
 
@@ -10,23 +17,31 @@ class Enemy(Enum):
     COW = "cow"
     PLANT = "plant"
 
-LOCATIONS = {
-    Location.FARM: [Enemy.CHICKEN, Enemy.PLANT, Enemy.COW],
-}
-
 ENEMIES = {
-    Enemy.CHICKEN: [
-        {"item": Item.FEATHER, "average": 25.5},
-        {"item": Item.BONES, "average": 1.0},
-        {"item": Item.RAW_CHICKEN, "average": 2.0},
-    ],
-    Enemy.COW: [
-        {"item": Item.COWHIDE, "average": 3.5},
-        {"item": Item.BONES, "average": 1.0},
-        {"item": Item.RAW_BEEF, "average": 3.0},
-    ],
-    Enemy.PLANT: [
-        {"item": Item.GP, "average": 3.0},
-        {"item": Item.POTATO, "average": 3.0},
-    ],
+    Enemy.CHICKEN: {
+        LOCATION: Location.FARM,
+        TTK: 1.0,
+        DROPS: [
+            {ITEM: Item.FEATHER, AVERAGE: 25.5},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.RAW_CHICKEN, AVERAGE: 2.0},
+        ],
+    },
+    Enemy.COW: {
+        LOCATION: Location.FARM,
+        TTK: 1.0,
+        DROPS: [
+            {ITEM: Item.COWHIDE, AVERAGE: 3.5},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.RAW_BEEF, AVERAGE: 3.0},
+        ],
+    },
+    Enemy.PLANT: {
+        LOCATION: Location.FARM,
+        TTK: 1.0,
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 3.0},
+            {ITEM: Item.POTATO, AVERAGE: 3.0},
+        ],
+    },
 }
