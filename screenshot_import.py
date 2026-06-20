@@ -274,7 +274,7 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
     if val_entries:
         print("# Add to ITEM_VALUES in items.py:")
         for ikey in val_entries:
-            print(f"    Item.{ikey}: 0,  # TODO: set gold value")
+            print(f"    Item.{ikey}: 0,  ")
     else:
         print("# (all items already have values in ITEM_VALUES)")
     print()
@@ -287,8 +287,8 @@ def generate_code(enemy_name: str, drops: list[dict]) -> None:
 
     print(f"# Add to ENEMIES dict in enemies.py:")
     print(f"    Enemy.{ekey}: {{")
-    print(f"        LOCATION: ...,  # TODO: e.g. Location.FARM")
-    print(f"        TTK: 1.0,  # TODO: seconds per kill")
+    print(f"        LOCATION: ..., ")
+    print(f"        TTK: 1.0,  ")
     print(f"        DROPS: [")
     for d in drops:
         ikey = to_enum_key(d[ITEM])
