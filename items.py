@@ -20,6 +20,10 @@ class Item(Enum):
     ONION_SEEDS = "onion_seeds"
     CABBAGE_SEEDS = "cabbage_seeds"
     TOMATO_SEEDS = "tomato_seeds"
+    BRONZE_ARROWS = "bronze_arrows"
+    NORMAL_SHORTBOW = "normal_shortbow"
+    SLINGSHOT = "slingshot"
+    OAK_SHORTBOW = "oak_shortbow"
 
 ITEM_VALUES = {
     Item.FEATHER: 2,
@@ -33,11 +37,15 @@ ITEM_VALUES = {
     Item.RAW_SARDINE: 3,
     Item.GP: 1,
     Item.POTATO: 1, 
-    Item.GARUM_SEEDS: 1,  # TODO: set gold value
+    Item.GARUM_SEEDS: 3,
     Item.BRONZE_SHIELD: 1,  
     Item.BRONZE_BATTLEAXE: 2,
     Item.POTATO_SEEDS: 1,
     Item.ONION_SEEDS: 5,
     Item.CABBAGE_SEEDS: 10,
     Item.TOMATO_SEEDS: 20,
+    Item.BRONZE_ARROWS: 1, 
+    Item.NORMAL_SHORTBOW: 5,
+    Item.SLINGSHOT: 15,
+    Item.OAK_SHORTBOW: 0,  # TODO: set gold value
 }
