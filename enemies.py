@@ -11,12 +11,16 @@ AVERAGE = "average"
 
 class Location(Enum):
     FARM = "farm"
+    GOLBIN_VILLAGE = "golbin_village"
+    GRAVEYARD = "graveyard"
 
 class Enemy(Enum):
     CHICKEN = "chicken"
     COW = "cow"
     PLANT = "plant"
-
+    GOLBIN = "golbin"
+    JUNIOR_FARMER = "junior_farmer"
+    
 ENEMIES = {
     Enemy.CHICKEN: {
         LOCATION: Location.FARM,
@@ -44,6 +48,33 @@ ENEMIES = {
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 2.5},
             {ITEM: Item.POTATO, AVERAGE: 3.0},
+        ],
+    },
+    Enemy.GOLBIN: {
+        LOCATION: Location.GOLBIN_VILLAGE,
+        TTK: 10,
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 6.0},
+            {ITEM: Item.BONES, AVERAGE: 0.5},
+            {ITEM: Item.WATER_RUNE, AVERAGE: 1.0},
+            {ITEM: Item.BODY_RUNE, AVERAGE: 1/2.0},
+            {ITEM: Item.RAW_SHRIMP, AVERAGE: 1.5},
+            {ITEM: Item.GARUM_SEEDS, AVERAGE: 0.5},
+            {ITEM: Item.BRONZE_SHIELD, AVERAGE: 0.1},
+            {ITEM: Item.BRONZE_BATTLEAXE, AVERAGE: 0.1},
+        ],
+    },
+      Enemy.JUNIOR_FARMER: {
+        LOCATION: Location.FARM,  
+        TTK: 14,
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 3.0},
+            {ITEM: Item.BONES, AVERAGE: 0.5},
+            {ITEM: Item.POTATO_SEEDS, AVERAGE: 6/8.0},
+            {ITEM: Item.GARUM_SEEDS, AVERAGE: 3/8.0},
+            {ITEM: Item.ONION_SEEDS, AVERAGE: 5/8.0},
+            {ITEM: Item.CABBAGE_SEEDS, AVERAGE: 2/8.0},
+            {ITEM: Item.TOMATO_SEEDS, AVERAGE: 1/8.0},
         ],
     },
 }

@@ -36,8 +36,8 @@ ITEM_VALUES = {
     Item.GARUM_SEEDS: 1,  # TODO: set gold value
     Item.BRONZE_SHIELD: 1,  
     Item.BRONZE_BATTLEAXE: 2,
-    Item.POTATO_SEEDS: 5/8.0,
-    Item.ONION_SEEDS: 1,
-    Item.CABBAGE_SEEDS: 1,
-    Item.TOMATO_SEEDS: 1,
+    Item.POTATO_SEEDS: 1,
+    Item.ONION_SEEDS: 5,
+    Item.CABBAGE_SEEDS: 10,
+    Item.TOMATO_SEEDS: 20,
 }
