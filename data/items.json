@@ -122,5 +122,8 @@
   "fire_rune": 0,
   "chaos_rune": 0,
   "death_rune": 0,
-  "emerald": 0
+  "emerald": 0,
+  "ice_arrows": 0,
+  "ice_shield": 0,
+  "ice_sword": 0
 }

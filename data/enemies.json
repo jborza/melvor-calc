@@ -1238,5 +1238,65 @@
       }
     ],
     "hp": 6000
+  },
+  "frozen_archer": {
+    "location": "Icy Hills",
+    "ttk": 1.0,
+    "combat_level": 27,
+    "hp": 3000,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 75.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "ice_arrows",
+        "average": 10.0
+      }
+    ]
+  },
+  "frozen_mammoth": {
+    "location": "Icy Hills",
+    "ttk": 1.0,
+    "combat_level": 58,
+    "hp": 7000,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 250.0
+      },
+      {
+        "item": "big_bones",
+        "average": 1.0
+      },
+      {
+        "item": "ice_shield",
+        "average": 0.5
+      }
+    ]
+  },
+  "ice_monster": {
+    "location": "Icy Hills",
+    "ttk": 1.0,
+    "combat_level": 75,
+    "hp": 5000,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 175.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "ice_sword",
+        "average": 0.5
+      }
+    ]
   }
 }
