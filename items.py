@@ -43,6 +43,26 @@ class Item(Enum):
     IRON_ARROWS = "iron_arrows"
     STEEL_ARROWS = "steel_arrows"
     BEEF = "beef"
+    STEEL_BOOTS = "steel_boots"
+    STEEL_HELMET = "steel_helmet"
+    STEEL_SHIELD = "steel_shield"
+    STEEL_SWORD = "steel_sword"
+    STEEL_SCIMITAR = "steel_scimitar"
+    STEEL_PLATELEGS = "steel_platelegs"
+    STEEL_PLATEBODY = "steel_platebody"
+    BLACK_BOOTS = "black_boots"
+    BLACK_HELMET = "black_helmet"
+    BLACK_DAGGER = "black_dagger"
+    BLACK_SHIELD = "black_shield"
+    BLACK_SWORD = "black_sword"
+    BLACK_BATTLEAXE = "black_battleaxe"
+    BLACK_2H_SWORD = "black_2h_sword"
+    BLACK_SCIMITAR = "black_scimitar"
+    BLACK_PLATELEGS = "black_platelegs"
+    BLACK_PLATEBODY = "black_platebody"
+    MITHRIL_ARROWS = "mithril_arrows"
+    ADAMANT_ARROWS = "adamant_arrows"
+    AMULET_OF_RANGED = "amulet_of_ranged"
 
 ITEM_VALUES = {
     Item.FEATHER: 2,
@@ -93,4 +113,24 @@ ITEM_VALUES = {
     Item.IRON_ARROWS: 0,  
     Item.STEEL_ARROWS: 0,  
     Item.BEEF: 5,
+    Item.STEEL_BOOTS: 10,  
+    Item.STEEL_HELMET: 10,  
+    Item.STEEL_SHIELD: 10,  
+    Item.STEEL_SWORD: 10,  
+    Item.STEEL_SCIMITAR: 10,  
+    Item.STEEL_PLATELEGS: 10,  
+    Item.STEEL_PLATEBODY: 10, 
+    Item.BLACK_BOOTS: 18,  
+    Item.BLACK_HELMET: 18,  
+    Item.BLACK_DAGGER: 18,  
+    Item.BLACK_SHIELD: 18,  
+    Item.BLACK_SWORD: 18,  
+    Item.BLACK_BATTLEAXE: 18,  
+    Item.BLACK_2H_SWORD: 18,  
+    Item.BLACK_SCIMITAR: 18,  
+    Item.BLACK_PLATELEGS: 18,  
+    Item.BLACK_PLATEBODY: 18,  
+    Item.MITHRIL_ARROWS: 0,  
+    Item.ADAMANT_ARROWS: 0,  
+    Item.AMULET_OF_RANGED: 0, 
 }

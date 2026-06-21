@@ -14,7 +14,11 @@ class Location(Enum):
     GOLBIN_VILLAGE = "Golbin Village"
     GRAVEYARD = "Graveyard"
     SANDY_SHORES = "Sandy Shores"
+    WET_FOREST = "Wet Forest"
     BANDIT_HIDEOUT = "Bandit Hideout"
+    GIANT_DUNGEON = "Giant Dungeon"
+    ICY_HILLS = "Icy Hills"
+    CASTLE_OF_KINGS = "Castle of Kings"
 
 class Enemy(Enum):
     PLANT = "plant"
@@ -28,7 +32,11 @@ class Enemy(Enum):
     SKELETON = "skeleton"
     SEAGULL = "seagull"
     BANDIT_TRAINEE = "bandit_trainee"
-    
+    BANDIT = "bandit"
+    STEEL_KNIGHT = "steel_knight"
+    BLACK_KNIGHT = "black_knight"
+     
+     
 ENEMIES = {
     Enemy.PLANT: {
         LOCATION: Location.FARM,
@@ -168,6 +176,52 @@ ENEMIES = {
             {ITEM: Item.IRON_ARROWS, AVERAGE: 5.0},
             {ITEM: Item.STEEL_ARROWS, AVERAGE: 5.0},
             {ITEM: Item.LEMONTYLE_SEEDS, AVERAGE: 2.5},
+        ],
+    },
+    Enemy.BANDIT: {
+        LOCATION: Location.BANDIT_HIDEOUT, 
+        TTK: 30.0,  
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 15.5},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.STEEL_ARROWS, AVERAGE: 7.5},
+            {ITEM: Item.MITHRIL_ARROWS, AVERAGE: 7.5},
+            {ITEM: Item.ADAMANT_ARROWS, AVERAGE: 7.5},
+            {ITEM: Item.OXILYME_SEEDS, AVERAGE: 2.5},
+            {ITEM: Item.AMULET_OF_RANGED, AVERAGE: 0.5},
+        ],
+    },
+    Enemy.STEEL_KNIGHT: {
+        LOCATION: Location.CASTLE_OF_KINGS, 
+        TTK: 1.0,  
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 5.5},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.STEEL_BOOTS, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_HELMET, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_SHIELD, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_SWORD, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_SCIMITAR, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_PLATELEGS, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_PLATEBODY, AVERAGE: 0.1},
+        ],
+    },
+     Enemy.BLACK_KNIGHT: {
+        LOCATION: Location.CASTLE_OF_KINGS, 
+        TTK: 30.0,  
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 30.0},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.BLACK_BOOTS, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_HELMET, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_DAGGER, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_SHIELD, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_SWORD, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_BATTLEAXE, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_2H_SWORD, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_SCIMITAR, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_PLATELEGS, AVERAGE: 0.1},
+            {ITEM: Item.BLACK_PLATEBODY, AVERAGE: 0.1},
         ],
     },
 }
