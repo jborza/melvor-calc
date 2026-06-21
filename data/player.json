@@ -1,8 +1,8 @@
 {
     "combat_level": 42,
     "attack": 42,
-    "strength": 35,
-    "defence": 32,
+    "strength": 36,
+    "defence": 33,
     "hitpoints": 38,
     "attack_interval": 2.4,
     "min_damage": 1,
