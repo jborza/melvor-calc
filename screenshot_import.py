@@ -6,7 +6,7 @@ from pathlib import Path
 import pytesseract
 from PIL import Image
 
-from data.constants import ITEM, AVERAGE, DROPS, TTK, LOCATION, COMBAT_LEVEL
+from data.constants import ITEM, AVERAGE, DROPS, TTK, LOCATION, COMBAT_LEVEL, HP
 
 DATA_DIR = Path(__file__).parent / "data"
 ITEMS_PATH = DATA_DIR / "items.json"
@@ -47,6 +47,7 @@ def commit_enemy(name: str, drops: list[dict]) -> None:
         LOCATION: "TODO",
         TTK: 1.0,
         COMBAT_LEVEL: 1,
+        HP: 0,
         DROPS: [
             {ITEM: to_snake(d[ITEM]), AVERAGE: d[AVERAGE]}
             for d in drops
