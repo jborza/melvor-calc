@@ -14,6 +14,7 @@ class Location(Enum):
     GOLBIN_VILLAGE = "Golbin Village"
     GRAVEYARD = "Graveyard"
     SANDY_SHORES = "Sandy Shores"
+    BANDIT_HIDEOUT = "Bandit Hideout"
 
 class Enemy(Enum):
     PLANT = "plant"
@@ -26,6 +27,7 @@ class Enemy(Enum):
     RANGED_GOLBIN = "ranged_golbin"
     SKELETON = "skeleton"
     SEAGULL = "seagull"
+    BANDIT_TRAINEE = "bandit_trainee"
     
 ENEMIES = {
     Enemy.PLANT: {
@@ -149,11 +151,23 @@ ENEMIES = {
     },
     Enemy.SEAGULL: {
         LOCATION: Location.SANDY_SHORES, 
-        TTK: 14.0,  
+        TTK: 10.0,  
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 3.0},
             {ITEM: Item.BONES, AVERAGE: 1.0},
-            {ITEM: Item.J_FEATHERS, AVERAGE: 27.5},
+            {ITEM: Item.FEATHER, AVERAGE: 27.5},
+        ],
+    },
+    Enemy.BANDIT_TRAINEE: {
+        LOCATION: Location.BANDIT_HIDEOUT, 
+        TTK: 35,  
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 15.5},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.BRONZE_ARROWS, AVERAGE: 5.0},
+            {ITEM: Item.IRON_ARROWS, AVERAGE: 5.0},
+            {ITEM: Item.STEEL_ARROWS, AVERAGE: 5.0},
+            {ITEM: Item.LEMONTYLE_SEEDS, AVERAGE: 2.5},
         ],
     },
 }
