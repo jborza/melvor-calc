@@ -956,10 +956,257 @@
       {
         "item": "yew_logs",
         "average": 0.5
-      },    
+      },
       {
         "item": "amulet_of_strength",
         "average": 0.01
+      }
+    ]
+  },
+  "mithril_knight": {
+    "location": "Castle of Kings",
+    "ttk": 100.0,
+    "combat_level": 33,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 30.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "mithril_boots",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_helmet",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_shield",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_sword",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_scimitar",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_platelegs",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_platebody",
+        "average": 0.5
+      }
+    ]
+  },
+  "adamant_knight": {
+    "location": "Castle of Kings",
+    "ttk": 1.0,
+    "combat_level": 69,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 65.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "adamant_boots",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_helmet",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_shield",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_sword",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_scimitar",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_platelegs",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_platebody",
+        "average": 0.5
+      },
+      {
+        "item": "obsidian_cape",
+        "average": 0.5
+      }
+    ]
+  },
+  "rune_knight": {
+    "location": "Castle of Kings",
+    "ttk": 1.0,
+    "combat_level": 103,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 175.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "rune_boots",
+        "average": 0.5
+      },
+      {
+        "item": "rune_helmet",
+        "average": 0.5
+      },
+      {
+        "item": "rune_shield",
+        "average": 0.5
+      },
+      {
+        "item": "rune_sword",
+        "average": 0.5
+      },
+      {
+        "item": "rune_scimitar",
+        "average": 0.5
+      },
+      {
+        "item": "rune_platelegs",
+        "average": 0.5
+      },
+      {
+        "item": "rune_platebody",
+        "average": 0.5
+      },
+      {
+        "item": "amulet_of_glory",
+        "average": 0.5
+      }
+    ]
+  },
+  "hill_giant": {
+    "location": "Giant Dungeon",
+    "ttk": 1.0,
+    "combat_level": 28,
+    "drops": [
+      {
+        "item": "bor",
+        "average": 16.0
+      },
+      {
+        "item": "big_bones",
+        "average": 1.0
+      },
+      {
+        "item": "iron_arrows",
+        "average": 7.5
+      },
+      {
+        "item": "steel_arrows",
+        "average": 7.5
+      },
+      {
+        "item": "onion_seeds",
+        "average": 5.0
+      },
+      {
+        "item": "cabbage_seeds",
+        "average": 5.0
+      },
+      {
+        "item": "mantalyme_seeds",
+        "average": 0.5
+      },
+      {
+        "item": "watermelon_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "sapphire",
+        "average": 0.5
+      },
+      {
+        "item": "ruby",
+        "average": 0.5
+      }
+    ]
+  },
+  "moss_giant": {
+    "location": "Giant Dungeon",
+    "ttk": 1.0,
+    "combat_level": 60,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 46.5
+      },
+      {
+        "item": "big_bones",
+        "average": 1.0
+      },
+      {
+        "item": "steel_arrows",
+        "average": 10.0
+      },
+      {
+        "item": "earth_rune",
+        "average": 7.5
+      },
+      {
+        "item": "strawberry_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "fire_rune",
+        "average": 5.0
+      },
+      {
+        "item": "lemontyle_seeds",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_arrows",
+        "average": 7.5
+      },
+      {
+        "item": "oxilyme_seeds",
+        "average": 0.5
+      },
+      {
+        "item": "snape_grass_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "chaos_rune",
+        "average": 2.5
+      },
+      {
+        "item": "death_rune",
+        "average": 2.5
+      },
+      {
+        "item": "emerald",
+        "average": 0.5
+      },
+      {
+        "item": "yew_tree_seeds",
+        "average": 0.5
       }
     ]
   }
