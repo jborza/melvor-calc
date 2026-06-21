@@ -63,6 +63,10 @@ class Item(Enum):
     MITHRIL_ARROWS = "mithril_arrows"
     ADAMANT_ARROWS = "adamant_arrows"
     AMULET_OF_RANGED = "amulet_of_ranged"
+    RUBY = "ruby"
+    IRON_PLATELEGS = "iron_platelegs"
+    IRON_PLATEBODY = "iron_platebody"
+    IRON_BOOTS = "iron_boots"
 
 ITEM_VALUES = {
     Item.FEATHER: 2,
@@ -114,11 +118,11 @@ ITEM_VALUES = {
     Item.STEEL_ARROWS: 0,  
     Item.BEEF: 5,
     Item.STEEL_BOOTS: 10,  
-    Item.STEEL_HELMET: 10,  
-    Item.STEEL_SHIELD: 10,  
+    Item.STEEL_HELMET: 18,  
+    Item.STEEL_SHIELD: 23,  
     Item.STEEL_SWORD: 10,  
     Item.STEEL_SCIMITAR: 10,  
-    Item.STEEL_PLATELEGS: 10,  
+    Item.STEEL_PLATELEGS: 25,  
     Item.STEEL_PLATEBODY: 10, 
     Item.BLACK_BOOTS: 18,  
     Item.BLACK_HELMET: 18,  
@@ -133,4 +137,8 @@ ITEM_VALUES = {
     Item.MITHRIL_ARROWS: 0,  
     Item.ADAMANT_ARROWS: 0,  
     Item.AMULET_OF_RANGED: 0, 
+    Item.RUBY: 555, 
+    Item.IRON_PLATELEGS: 21,
+    Item.IRON_PLATEBODY: 21,
+    Item.IRON_BOOTS: 13,
 }

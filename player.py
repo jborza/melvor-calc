@@ -1,7 +1,7 @@
 PLAYER = {
-    "combat_level": 1,
-    "attack": 1,
-    "strength": 1,
-    "defence": 1,
-    "hitpoints": 10,
+    "combat_level": 39,
+    "attack": 42,
+    "strength": 28,
+    "defence": 32,
+    "hitpoints": 36,
 }

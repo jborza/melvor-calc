@@ -31,6 +31,7 @@ class Enemy(Enum):
     GOLBIN = "golbin"
     RANGED_GOLBIN = "ranged_golbin"
     SKELETON = "skeleton"
+    ZOMBIE = "zombie"
     SEAGULL = "seagull"
     BANDIT_TRAINEE = "bandit_trainee"
     BANDIT = "bandit"
@@ -237,6 +238,19 @@ ENEMIES = {
             {ITEM: Item.BLACK_SCIMITAR, AVERAGE: 0.1},
             {ITEM: Item.BLACK_PLATELEGS, AVERAGE: 0.1},
             {ITEM: Item.BLACK_PLATEBODY, AVERAGE: 0.1},
+        ],
+    },
+    Enemy.ZOMBIE: {
+        LOCATION: Location.GRAVEYARD, 
+        TTK: 30.0,  
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 50.0},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.GARUM_SEEDS, AVERAGE: 1.5},
+            {ITEM: Item.IRON_PLATEBODY, AVERAGE: 0.1},
+            {ITEM: Item.IRON_BOOTS, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_PLATEBODY, AVERAGE: 0.1},
+            {ITEM: Item.STEEL_BOOTS, AVERAGE: 0.1},
         ],
     },
 }
