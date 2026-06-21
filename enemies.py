@@ -4,6 +4,7 @@ from items import Item
 
 LOCATION = "location"
 TTK = "ttk"
+COMBAT_LEVEL = "combat_level"
 DROPS = "drops"
 ITEM = "item"
 AVERAGE = "average"
@@ -41,6 +42,7 @@ ENEMIES = {
     Enemy.PLANT: {
         LOCATION: Location.FARM,
         TTK: 7,
+        COMBAT_LEVEL: 1,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 2.5},
             {ITEM: Item.POTATO, AVERAGE: 3.0},
@@ -49,6 +51,7 @@ ENEMIES = {
     Enemy.CHICKEN: {
         LOCATION: Location.FARM,
         TTK: 7,
+        COMBAT_LEVEL: 1,
         DROPS: [
             {ITEM: Item.FEATHER, AVERAGE: 36}, #0-90
             {ITEM: Item.BONES, AVERAGE: 1},
@@ -59,6 +62,7 @@ ENEMIES = {
     Enemy.COW: {
         LOCATION: Location.FARM,
         TTK: 12.0,
+        COMBAT_LEVEL: 2,
         DROPS: [
             {ITEM: Item.LEATHER, AVERAGE: 2},
             {ITEM: Item.BONES, AVERAGE: 1},
@@ -69,6 +73,7 @@ ENEMIES = {
     Enemy.JUNIOR_FARMER: {
         LOCATION: Location.FARM,  
         TTK: 14,
+        COMBAT_LEVEL: 4,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 3.0},
             {ITEM: Item.BONES, AVERAGE: 1},
@@ -81,7 +86,8 @@ ENEMIES = {
     },
     Enemy.ADULT_FARMER: {
         LOCATION: Location.FARM, 
-        TTK: 14.0,  
+        TTK: 14.0,
+        COMBAT_LEVEL: 8,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 3.0},
             {ITEM: Item.BONES, AVERAGE: 1},
@@ -100,7 +106,8 @@ ENEMIES = {
     },
     Enemy.MASTER_FARMER: {
         LOCATION: Location.FARM, 
-        TTK: 24.0,  
+        TTK: 24.0,
+        COMBAT_LEVEL: 15,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 3.0},
             {ITEM: Item.BONES, AVERAGE: 1.0},
@@ -123,6 +130,7 @@ ENEMIES = {
     Enemy.GOLBIN: {
         LOCATION: Location.GOLBIN_VILLAGE,
         TTK: 10,
+        COMBAT_LEVEL: 3,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 6.0},
             {ITEM: Item.BONES, AVERAGE: 1},
@@ -137,6 +145,7 @@ ENEMIES = {
     Enemy.RANGED_GOLBIN: {
         LOCATION: Location.GOLBIN_VILLAGE,
         TTK: (19+16+17.2+17+13+17+22+14)/8.0,
+        COMBAT_LEVEL: 4,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 6.0},
             {ITEM: Item.BONES, AVERAGE: 1},
@@ -150,7 +159,8 @@ ENEMIES = {
     },
     Enemy.SKELETON: {
         LOCATION: Location.GRAVEYARD, 
-        TTK: 14.0,  
+        TTK: 14.0,
+        COMBAT_LEVEL: 10,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 5.5},
             {ITEM: Item.BONES, AVERAGE: 0.5},
@@ -159,7 +169,8 @@ ENEMIES = {
     },
     Enemy.SEAGULL: {
         LOCATION: Location.SANDY_SHORES, 
-        TTK: 10.0,  
+        TTK: 10.0,
+        COMBAT_LEVEL: 1,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 3.0},
             {ITEM: Item.BONES, AVERAGE: 1.0},
@@ -168,7 +179,8 @@ ENEMIES = {
     },
     Enemy.BANDIT_TRAINEE: {
         LOCATION: Location.BANDIT_HIDEOUT, 
-        TTK: 35,  
+        TTK: 35,
+        COMBAT_LEVEL: 21,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 15.5},
             {ITEM: Item.BONES, AVERAGE: 1.0},
@@ -180,7 +192,8 @@ ENEMIES = {
     },
     Enemy.BANDIT: {
         LOCATION: Location.BANDIT_HIDEOUT, 
-        TTK: 30.0,  
+        TTK: 30.0,
+        COMBAT_LEVEL: 40,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 15.5},
             {ITEM: Item.BONES, AVERAGE: 1.0},
@@ -193,7 +206,8 @@ ENEMIES = {
     },
     Enemy.STEEL_KNIGHT: {
         LOCATION: Location.CASTLE_OF_KINGS, 
-        TTK: 1.0,  
+        TTK: 1.0,
+        COMBAT_LEVEL: 100,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 5.5},
             {ITEM: Item.BONES, AVERAGE: 1.0},
@@ -208,7 +222,8 @@ ENEMIES = {
     },
      Enemy.BLACK_KNIGHT: {
         LOCATION: Location.CASTLE_OF_KINGS, 
-        TTK: 30.0,  
+        TTK: 30.0,
+        COMBAT_LEVEL: 142,
         DROPS: [
             {ITEM: Item.GP, AVERAGE: 30.0},
             {ITEM: Item.BONES, AVERAGE: 1.0},
