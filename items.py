@@ -34,6 +34,13 @@ class Item(Enum):
     SNAPE_GRASS_SEEDS = "snape_grass_seeds"
     HEADLESS_ARROWS = "headless_arrows"
     J_FEATHERS = "j_feathers"
+    LEMONTYLE_SEEDS = "lemontyle_seeds"
+    OXILYME_SEEDS = "oxilyme_seeds"
+    WILLOW_TREE_SEEDS = "willow_tree_seeds"
+    MAPLE_TREE_SEEDS = "maple_tree_seeds"
+    YEW_TREE_SEEDS = "yew_tree_seeds"
+    MAGIC_TREE_SEEDS = "magic_tree_seeds"
+    BOBS_RAKE = "bobs_rake"
 
 ITEM_VALUES = {
     Item.FEATHER: 2,
@@ -75,4 +82,11 @@ ITEM_VALUES = {
     Item.SNAPE_GRASS_SEEDS: 0,  
     Item.HEADLESS_ARROWS: 1,  
     Item.J_FEATHERS: 0,  
+    Item.LEMONTYLE_SEEDS: 0,  
+    Item.OXILYME_SEEDS: 0,  
+    Item.WILLOW_TREE_SEEDS: 0,  
+    Item.MAPLE_TREE_SEEDS: 0,  
+    Item.YEW_TREE_SEEDS: 0,  
+    Item.MAGIC_TREE_SEEDS: 0,  
+    Item.BOBS_RAKE: 0,  
 }

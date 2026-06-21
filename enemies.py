@@ -20,9 +20,10 @@ class Enemy(Enum):
     CHICKEN = "chicken"
     COW = "cow"
     JUNIOR_FARMER = "junior_farmer"
+    ADULT_FARMER = "adult_farmer"
+    MASTER_FARMER = "master_farmer"
     GOLBIN = "golbin"
     RANGED_GOLBIN = "ranged_golbin"
-    ADULT_FARMER = "adult_farmer"
     SKELETON = "skeleton"
     SEAGULL = "seagull"
     
@@ -55,21 +56,7 @@ ENEMIES = {
             {ITEM: Item.GP, AVERAGE: 2.5},
         ],
     },
-    Enemy.GOLBIN: {
-        LOCATION: Location.GOLBIN_VILLAGE,
-        TTK: 10,
-        DROPS: [
-            {ITEM: Item.GP, AVERAGE: 6.0},
-            {ITEM: Item.BONES, AVERAGE: 1},
-            {ITEM: Item.WATER_RUNE, AVERAGE: 1.0},
-            {ITEM: Item.BODY_RUNE, AVERAGE: 1/2.0},
-            {ITEM: Item.RAW_SHRIMP, AVERAGE: 1.5},
-            {ITEM: Item.GARUM_SEEDS, AVERAGE: 0.5},
-            {ITEM: Item.BRONZE_SHIELD, AVERAGE: 0.1},
-            {ITEM: Item.BRONZE_BATTLEAXE, AVERAGE: 0.1},
-        ],
-    },
-      Enemy.JUNIOR_FARMER: {
+    Enemy.JUNIOR_FARMER: {
         LOCATION: Location.FARM,  
         TTK: 14,
         DROPS: [
@@ -80,20 +67,6 @@ ENEMIES = {
             {ITEM: Item.ONION_SEEDS, AVERAGE: 5/8.0},
             {ITEM: Item.CABBAGE_SEEDS, AVERAGE: 2/8.0},
             {ITEM: Item.TOMATO_SEEDS, AVERAGE: 1/8.0},
-        ],
-    },
-    Enemy.RANGED_GOLBIN: {
-        LOCATION: Location.GOLBIN_VILLAGE,
-        TTK: (19+16+17.2+17+13+17+22+14)/8.0,
-        DROPS: [
-            {ITEM: Item.GP, AVERAGE: 6.0},
-            {ITEM: Item.BONES, AVERAGE: 1},
-            {ITEM: Item.BRONZE_ARROWS, AVERAGE: 2.0},
-            {ITEM: Item.RAW_SHRIMP, AVERAGE: 0.6},
-            {ITEM: Item.GARUM_SEEDS, AVERAGE: 0.1},
-            {ITEM: Item.NORMAL_SHORTBOW, AVERAGE: 0.6},
-            {ITEM: Item.SLINGSHOT, AVERAGE: 0.4},
-            {ITEM: Item.OAK_SHORTBOW, AVERAGE: 0.05},
         ],
     },
     Enemy.ADULT_FARMER: {
@@ -113,6 +86,56 @@ ENEMIES = {
             {ITEM: Item.COMPOST, AVERAGE: 2.5},
             {ITEM: Item.OAK_TREE_SEEDS, AVERAGE: 2.5},
             {ITEM: Item.SNAPE_GRASS_SEEDS, AVERAGE: 2.5},
+        ],
+    },
+    Enemy.MASTER_FARMER: {
+        LOCATION: Location.FARM, 
+        TTK: 24.0,  
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 3.0},
+            {ITEM: Item.BONES, AVERAGE: 1.0},
+            {ITEM: Item.TOMATO_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.SWEETCORN_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.OAK_TREE_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.LEMONTYLE_SEEDS, AVERAGE: 1.0},
+            {ITEM: Item.STRAWBERRY_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.OXILYME_SEEDS, AVERAGE: 1.0},
+            {ITEM: Item.WILLOW_TREE_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.WATERMELON_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.COMPOST, AVERAGE: 4.0},
+            {ITEM: Item.MAPLE_TREE_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.SNAPE_GRASS_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.YEW_TREE_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.MAGIC_TREE_SEEDS, AVERAGE: 4.0},
+            {ITEM: Item.BOBS_RAKE, AVERAGE: 0.5},
+        ],
+    },
+    Enemy.GOLBIN: {
+        LOCATION: Location.GOLBIN_VILLAGE,
+        TTK: 10,
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 6.0},
+            {ITEM: Item.BONES, AVERAGE: 1},
+            {ITEM: Item.WATER_RUNE, AVERAGE: 1.0},
+            {ITEM: Item.BODY_RUNE, AVERAGE: 1/2.0},
+            {ITEM: Item.RAW_SHRIMP, AVERAGE: 1.5},
+            {ITEM: Item.GARUM_SEEDS, AVERAGE: 0.5},
+            {ITEM: Item.BRONZE_SHIELD, AVERAGE: 0.1},
+            {ITEM: Item.BRONZE_BATTLEAXE, AVERAGE: 0.1},
+        ],
+    },
+    Enemy.RANGED_GOLBIN: {
+        LOCATION: Location.GOLBIN_VILLAGE,
+        TTK: (19+16+17.2+17+13+17+22+14)/8.0,
+        DROPS: [
+            {ITEM: Item.GP, AVERAGE: 6.0},
+            {ITEM: Item.BONES, AVERAGE: 1},
+            {ITEM: Item.BRONZE_ARROWS, AVERAGE: 2.0},
+            {ITEM: Item.RAW_SHRIMP, AVERAGE: 0.6},
+            {ITEM: Item.GARUM_SEEDS, AVERAGE: 0.1},
+            {ITEM: Item.NORMAL_SHORTBOW, AVERAGE: 0.6},
+            {ITEM: Item.SLINGSHOT, AVERAGE: 0.4},
+            {ITEM: Item.OAK_SHORTBOW, AVERAGE: 0.05},
         ],
     },
     Enemy.SKELETON: {
