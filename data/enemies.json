@@ -12,7 +12,8 @@
         "item": "potato",
         "average": 3.0
       }
-    ]
+    ],
+    "hp": 200
   },
   "chicken": {
     "location": "Farm",
@@ -35,7 +36,8 @@
         "item": "gp",
         "average": 2.5
       }
-    ]
+    ],
+    "hp": 300
   },
   "cow": {
     "location": "Farm",
@@ -58,7 +60,8 @@
         "item": "gp",
         "average": 2.5
       }
-    ]
+    ],
+    "hp": 800
   },
   "junior_farmer": {
     "location": "Farm",
@@ -93,7 +96,8 @@
         "item": "tomato_seeds",
         "average": 0.125
       }
-    ]
+    ],
+    "hp": 800
   },
   "adult_farmer": {
     "location": "Farm",
@@ -152,7 +156,8 @@
         "item": "snape_grass_seeds",
         "average": 2.5
       }
-    ]
+    ],
+    "hp": 2000
   },
   "master_farmer": {
     "location": "Farm",
@@ -223,7 +228,8 @@
         "item": "bobs_rake",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 2800
   },
   "golbin": {
     "location": "Golbin Village",
@@ -262,7 +268,8 @@
         "item": "bronze_battleaxe",
         "average": 0.1
       }
-    ]
+    ],
+    "hp": 500
   },
   "ranged_golbin": {
     "location": "Golbin Village",
@@ -301,7 +308,8 @@
         "item": "oak_shortbow",
         "average": 0.05
       }
-    ]
+    ],
+    "hp": 1000
   },
   "skeleton": {
     "location": "Graveyard",
@@ -320,7 +328,8 @@
         "item": "headless_arrows",
         "average": 2.5
       }
-    ]
+    ],
+    "hp": 1000
   },
   "seagull": {
     "location": "Sandy Shores",
@@ -339,7 +348,8 @@
         "item": "feather",
         "average": 27.5
       }
-    ]
+    ],
+    "hp": 600
   },
   "bandit_trainee": {
     "location": "Bandit Hideout",
@@ -370,7 +380,8 @@
         "item": "lemontyle_seeds",
         "average": 2.5
       }
-    ]
+    ],
+    "hp": 2000
   },
   "bandit": {
     "location": "Bandit Hideout",
@@ -405,7 +416,8 @@
         "item": "amulet_of_ranged",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 4000
   },
   "steel_knight": {
     "location": "Castle of Kings",
@@ -448,7 +460,8 @@
         "item": "steel_platebody",
         "average": 0.1
       }
-    ]
+    ],
+    "hp": 1500
   },
   "black_knight": {
     "location": "Castle of Kings",
@@ -503,7 +516,8 @@
         "item": "black_platebody",
         "average": 0.1
       }
-    ]
+    ],
+    "hp": 2000
   },
   "zombie": {
     "location": "Graveyard",
@@ -538,7 +552,8 @@
         "item": "steel_boots",
         "average": 0.1
       }
-    ]
+    ],
+    "hp": 3000
   },
   "tentacle": {
     "location": "Sandy Shores",
@@ -573,7 +588,8 @@
         "item": "burnt_cave_fish",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 2500
   },
   "giant_crab": {
     "location": "Sandy Shores",
@@ -596,7 +612,8 @@
         "item": "treasure_chest",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 6000
   },
   "confused_pirate": {
     "location": "Sandy Shores",
@@ -627,7 +644,8 @@
         "item": "adamant_scimitar",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 4000
   },
   "leech": {
     "location": "Wet Forest",
@@ -650,7 +668,8 @@
         "item": "chest_of_witwix",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 2000
   },
   "zombie_hand": {
     "location": "Graveyard",
@@ -681,7 +700,8 @@
         "item": "iron_platelegs",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 2000
   },
   "ghost": {
     "location": "Graveyard",
@@ -700,7 +720,8 @@
         "item": "oxilyme_seeds",
         "average": 2.5
       }
-    ]
+    ],
+    "hp": 4000
   },
   "sweaty_monster": {
     "location": "Wet Forest",
@@ -787,7 +808,8 @@
         "item": "amulet_of_accuracy",
         "average": 0.01
       }
-    ]
+    ],
+    "hp": 2800
   },
   "wet_monster": {
     "location": "Wet Forest",
@@ -874,7 +896,8 @@
         "item": "amulet_of_defence",
         "average": 0.01
       }
-    ]
+    ],
+    "hp": 3000
   },
   "moist_monster": {
     "location": "Wet Forest",
@@ -961,7 +984,8 @@
         "item": "amulet_of_strength",
         "average": 0.01
       }
-    ]
+    ],
+    "hp": 2500
   },
   "mithril_knight": {
     "location": "Castle of Kings",
@@ -1004,7 +1028,8 @@
         "item": "mithril_platebody",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 2500
   },
   "adamant_knight": {
     "location": "Castle of Kings",
@@ -1051,7 +1076,8 @@
         "item": "obsidian_cape",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 6000
   },
   "rune_knight": {
     "location": "Castle of Kings",
@@ -1098,7 +1124,8 @@
         "item": "amulet_of_glory",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 8000
   },
   "hill_giant": {
     "location": "Giant Dungeon",
@@ -1145,7 +1172,8 @@
         "item": "ruby",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 3500
   },
   "moss_giant": {
     "location": "Giant Dungeon",
@@ -1208,6 +1236,7 @@
         "item": "yew_tree_seeds",
         "average": 0.5
       }
-    ]
+    ],
+    "hp": 6000
   }
 }
