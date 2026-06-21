@@ -63,7 +63,7 @@
   "junior_farmer": {
     "location": "Farm",
     "ttk": 14,
-    "combat_level": 4,
+    "combat_level": 6,
     "drops": [
       {
         "item": "gp",
@@ -98,7 +98,7 @@
   "adult_farmer": {
     "location": "Farm",
     "ttk": 14.0,
-    "combat_level": 8,
+    "combat_level": 23,
     "drops": [
       {
         "item": "gp",
@@ -157,7 +157,7 @@
   "master_farmer": {
     "location": "Farm",
     "ttk": 24.0,
-    "combat_level": 15,
+    "combat_level": 47,
     "drops": [
       {
         "item": "gp",
@@ -228,7 +228,7 @@
   "golbin": {
     "location": "Golbin Village",
     "ttk": 10,
-    "combat_level": 3,
+    "combat_level": 2,
     "drops": [
       {
         "item": "gp",
@@ -267,7 +267,7 @@
   "ranged_golbin": {
     "location": "Golbin Village",
     "ttk": 16.9,
-    "combat_level": 4,
+    "combat_level": 7,
     "drops": [
       {
         "item": "gp",
@@ -306,7 +306,7 @@
   "skeleton": {
     "location": "Graveyard",
     "ttk": 14.0,
-    "combat_level": 10,
+    "combat_level": 7,
     "drops": [
       {
         "item": "gp",
@@ -325,7 +325,7 @@
   "seagull": {
     "location": "Sandy Shores",
     "ttk": 10.0,
-    "combat_level": 1,
+    "combat_level": 2,
     "drops": [
       {
         "item": "gp",
@@ -344,7 +344,7 @@
   "bandit_trainee": {
     "location": "Bandit Hideout",
     "ttk": 35,
-    "combat_level": 21,
+    "combat_level": 23,
     "drops": [
       {
         "item": "gp",
@@ -375,7 +375,7 @@
   "bandit": {
     "location": "Bandit Hideout",
     "ttk": 30.0,
-    "combat_level": 40,
+    "combat_level": 44,
     "drops": [
       {
         "item": "gp",
@@ -409,8 +409,8 @@
   },
   "steel_knight": {
     "location": "Castle of Kings",
-    "ttk": 1.0,
-    "combat_level": 100,
+    "ttk": 99.0,
+    "combat_level": 12,
     "drops": [
       {
         "item": "gp",
@@ -453,7 +453,7 @@
   "black_knight": {
     "location": "Castle of Kings",
     "ttk": 30.0,
-    "combat_level": 142,
+    "combat_level": 23,
     "drops": [
       {
         "item": "gp",
@@ -508,7 +508,7 @@
   "zombie": {
     "location": "Graveyard",
     "ttk": 30.0,
-    "combat_level": 20,
+    "combat_level": 34,
     "drops": [
       {
         "item": "gp",
@@ -537,6 +537,429 @@
       {
         "item": "steel_boots",
         "average": 0.1
+      }
+    ]
+  },
+  "tentacle": {
+    "location": "Sandy Shores",
+    "ttk": 30.0,
+    "combat_level": 14,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 10.5
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "iron_ore",
+        "average": 2.5
+      },
+      {
+        "item": "coal_ore",
+        "average": 2.5
+      },
+      {
+        "item": "raw_sardine",
+        "average": 1.5
+      },
+      {
+        "item": "raw_herring",
+        "average": 1.5
+      },
+      {
+        "item": "burnt_cave_fish",
+        "average": 0.5
+      }
+    ]
+  },
+  "giant_crab": {
+    "location": "Sandy Shores",
+    "ttk": 30.0,
+    "combat_level": 33,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 20.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "raw_crab",
+        "average": 0.5
+      },
+      {
+        "item": "treasure_chest",
+        "average": 0.5
+      }
+    ]
+  },
+  "confused_pirate": {
+    "location": "Sandy Shores",
+    "ttk": 60.0,
+    "combat_level": 34,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 45.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "steel_scimitar",
+        "average": 0.5
+      },
+      {
+        "item": "black_scimitar",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_scimitar",
+        "average": 0.5
+      },
+      {
+        "item": "adamant_scimitar",
+        "average": 0.5
+      }
+    ]
+  },
+  "leech": {
+    "location": "Wet Forest",
+    "ttk": 20.0,
+    "combat_level": 20,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 5.5
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "garum_seeds",
+        "average": 0.5
+      },
+      {
+        "item": "chest_of_witwix",
+        "average": 0.5
+      }
+    ]
+  },
+  "zombie_hand": {
+    "location": "Graveyard",
+    "ttk": 20.0,
+    "combat_level": 23,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 50.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "bronze_platebody",
+        "average": 0.5
+      },
+      {
+        "item": "bronze_platelegs",
+        "average": 0.5
+      },
+      {
+        "item": "iron_platebody",
+        "average": 0.5
+      },
+      {
+        "item": "iron_platelegs",
+        "average": 0.5
+      }
+    ]
+  },
+  "ghost": {
+    "location": "Graveyard",
+    "ttk": 99.0,
+    "combat_level": 46,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 5.5
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "oxilyme_seeds",
+        "average": 2.5
+      }
+    ]
+  },
+  "sweaty_monster": {
+    "location": "Wet Forest",
+    "ttk": 50.0,
+    "combat_level": 27,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 50.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "silver_ore",
+        "average": 0.5
+      },
+      {
+        "item": "salmon",
+        "average": 0.5
+      },
+      {
+        "item": "raw_trout",
+        "average": 0.5
+      },
+      {
+        "item": "raw_salmon",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_ore",
+        "average": 0.5
+      },
+      {
+        "item": "raw_lobster",
+        "average": 0.5
+      },
+      {
+        "item": "lobster",
+        "average": 0.5
+      },
+      {
+        "item": "steel_bar",
+        "average": 0.5
+      },
+      {
+        "item": "maple_logs",
+        "average": 0.5
+      },
+      {
+        "item": "teak_logs",
+        "average": 0.5
+      },
+      {
+        "item": "oxilyme_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "gold_bar",
+        "average": 0.5
+      },
+      {
+        "item": "topaz",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_bar",
+        "average": 0.5
+      },
+      {
+        "item": "adamantite_ore",
+        "average": 0.5
+      },
+      {
+        "item": "shark",
+        "average": 0.5
+      },
+      {
+        "item": "yew_logs",
+        "average": 0.5
+      },
+      {
+        "item": "amulet_of_accuracy",
+        "average": 0.01
+      }
+    ]
+  },
+  "wet_monster": {
+    "location": "Wet Forest",
+    "ttk": 50.0,
+    "combat_level": 34,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 50.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "silver_ore",
+        "average": 0.5
+      },
+      {
+        "item": "salmon",
+        "average": 0.5
+      },
+      {
+        "item": "raw_trout",
+        "average": 0.5
+      },
+      {
+        "item": "raw_salmon",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_ore",
+        "average": 0.5
+      },
+      {
+        "item": "raw_lobster",
+        "average": 0.5
+      },
+      {
+        "item": "lobster",
+        "average": 0.5
+      },
+      {
+        "item": "steel_bar",
+        "average": 0.5
+      },
+      {
+        "item": "maple_logs",
+        "average": 0.5
+      },
+      {
+        "item": "teak_logs",
+        "average": 0.5
+      },
+      {
+        "item": "mantalyme_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "gold_bar",
+        "average": 0.5
+      },
+      {
+        "item": "topaz",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_bar",
+        "average": 0.5
+      },
+      {
+        "item": "adamantite_ore",
+        "average": 0.5
+      },
+      {
+        "item": "shark",
+        "average": 0.5
+      },
+      {
+        "item": "yew_logs",
+        "average": 0.5
+      },
+      {
+        "item": "amulet_of_defence",
+        "average": 0.01
+      }
+    ]
+  },
+  "moist_monster": {
+    "location": "Wet Forest",
+    "ttk": 85.0,
+    "combat_level": 35,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 50.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "silver_ore",
+        "average": 0.5
+      },
+      {
+        "item": "salmon",
+        "average": 0.5
+      },
+      {
+        "item": "m_raw_trout",
+        "average": 0.5
+      },
+      {
+        "item": "raw_salmon",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_ore",
+        "average": 0.5
+      },
+      {
+        "item": "raw_lobster",
+        "average": 0.5
+      },
+      {
+        "item": "lobster",
+        "average": 0.5
+      },
+      {
+        "item": "steel_bar",
+        "average": 0.5
+      },
+      {
+        "item": "maple_logs",
+        "average": 0.5
+      },
+      {
+        "item": "teak_logs",
+        "average": 0.5
+      },
+      {
+        "item": "lemontyle_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "gold_bar",
+        "average": 0.5
+      },
+      {
+        "item": "topaz",
+        "average": 0.5
+      },
+      {
+        "item": "mithril_bar",
+        "average": 0.5
+      },
+      {
+        "item": "adamantite_ore",
+        "average": 0.5
+      },
+      {
+        "item": "shark",
+        "average": 0.5
+      },
+      {
+        "item": "yew_logs",
+        "average": 0.5
+      },    
+      {
+        "item": "amulet_of_strength",
+        "average": 0.01
       }
     ]
   }
