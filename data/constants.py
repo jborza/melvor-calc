@@ -1,0 +1,6 @@
+LOCATION = "location"
+TTK = "ttk"
+COMBAT_LEVEL = "combat_level"
+DROPS = "drops"
+ITEM = "item"
+AVERAGE = "average"

@@ -1,0 +1,543 @@
+{
+  "plant": {
+    "location": "Farm",
+    "ttk": 7,
+    "combat_level": 1,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 2.5
+      },
+      {
+        "item": "potato",
+        "average": 3.0
+      }
+    ]
+  },
+  "chicken": {
+    "location": "Farm",
+    "ttk": 7,
+    "combat_level": 1,
+    "drops": [
+      {
+        "item": "feather",
+        "average": 36
+      },
+      {
+        "item": "bones",
+        "average": 1
+      },
+      {
+        "item": "raw_chicken",
+        "average": 0.66
+      },
+      {
+        "item": "gp",
+        "average": 2.5
+      }
+    ]
+  },
+  "cow": {
+    "location": "Farm",
+    "ttk": 12.0,
+    "combat_level": 2,
+    "drops": [
+      {
+        "item": "leather",
+        "average": 2
+      },
+      {
+        "item": "bones",
+        "average": 1
+      },
+      {
+        "item": "raw_beef",
+        "average": 2.2
+      },
+      {
+        "item": "gp",
+        "average": 2.5
+      }
+    ]
+  },
+  "junior_farmer": {
+    "location": "Farm",
+    "ttk": 14,
+    "combat_level": 4,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 3.0
+      },
+      {
+        "item": "bones",
+        "average": 1
+      },
+      {
+        "item": "potato_seeds",
+        "average": 0.75
+      },
+      {
+        "item": "garum_seeds",
+        "average": 0.375
+      },
+      {
+        "item": "onion_seeds",
+        "average": 0.625
+      },
+      {
+        "item": "cabbage_seeds",
+        "average": 0.25
+      },
+      {
+        "item": "tomato_seeds",
+        "average": 0.125
+      }
+    ]
+  },
+  "adult_farmer": {
+    "location": "Farm",
+    "ttk": 14.0,
+    "combat_level": 8,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 3.0
+      },
+      {
+        "item": "bones",
+        "average": 1
+      },
+      {
+        "item": "onion_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "cabbage_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "tomato_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "sourweed_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "mantalyme_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "sweetcorn_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "strawberry_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "watermelon_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "compost",
+        "average": 2.5
+      },
+      {
+        "item": "oak_tree_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "snape_grass_seeds",
+        "average": 2.5
+      }
+    ]
+  },
+  "master_farmer": {
+    "location": "Farm",
+    "ttk": 24.0,
+    "combat_level": 15,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 3.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "tomato_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "sweetcorn_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "oak_tree_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "lemontyle_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "strawberry_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "oxilyme_seeds",
+        "average": 1.0
+      },
+      {
+        "item": "willow_tree_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "watermelon_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "compost",
+        "average": 4.0
+      },
+      {
+        "item": "maple_tree_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "snape_grass_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "yew_tree_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "magic_tree_seeds",
+        "average": 4.0
+      },
+      {
+        "item": "bobs_rake",
+        "average": 0.5
+      }
+    ]
+  },
+  "golbin": {
+    "location": "Golbin Village",
+    "ttk": 10,
+    "combat_level": 3,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 6.0
+      },
+      {
+        "item": "bones",
+        "average": 1
+      },
+      {
+        "item": "water_rune",
+        "average": 1.0
+      },
+      {
+        "item": "body_rune",
+        "average": 0.5
+      },
+      {
+        "item": "raw_shrimp",
+        "average": 1.5
+      },
+      {
+        "item": "garum_seeds",
+        "average": 0.5
+      },
+      {
+        "item": "bronze_shield",
+        "average": 0.1
+      },
+      {
+        "item": "bronze_battleaxe",
+        "average": 0.1
+      }
+    ]
+  },
+  "ranged_golbin": {
+    "location": "Golbin Village",
+    "ttk": 16.9,
+    "combat_level": 4,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 6.0
+      },
+      {
+        "item": "bones",
+        "average": 1
+      },
+      {
+        "item": "bronze_arrows",
+        "average": 2.0
+      },
+      {
+        "item": "raw_shrimp",
+        "average": 0.6
+      },
+      {
+        "item": "garum_seeds",
+        "average": 0.1
+      },
+      {
+        "item": "normal_shortbow",
+        "average": 0.6
+      },
+      {
+        "item": "slingshot",
+        "average": 0.4
+      },
+      {
+        "item": "oak_shortbow",
+        "average": 0.05
+      }
+    ]
+  },
+  "skeleton": {
+    "location": "Graveyard",
+    "ttk": 14.0,
+    "combat_level": 10,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 5.5
+      },
+      {
+        "item": "bones",
+        "average": 0.5
+      },
+      {
+        "item": "headless_arrows",
+        "average": 2.5
+      }
+    ]
+  },
+  "seagull": {
+    "location": "Sandy Shores",
+    "ttk": 10.0,
+    "combat_level": 1,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 3.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "feather",
+        "average": 27.5
+      }
+    ]
+  },
+  "bandit_trainee": {
+    "location": "Bandit Hideout",
+    "ttk": 35,
+    "combat_level": 21,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 15.5
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "bronze_arrows",
+        "average": 5.0
+      },
+      {
+        "item": "iron_arrows",
+        "average": 5.0
+      },
+      {
+        "item": "steel_arrows",
+        "average": 5.0
+      },
+      {
+        "item": "lemontyle_seeds",
+        "average": 2.5
+      }
+    ]
+  },
+  "bandit": {
+    "location": "Bandit Hideout",
+    "ttk": 30.0,
+    "combat_level": 40,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 15.5
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "steel_arrows",
+        "average": 7.5
+      },
+      {
+        "item": "mithril_arrows",
+        "average": 7.5
+      },
+      {
+        "item": "adamant_arrows",
+        "average": 7.5
+      },
+      {
+        "item": "oxilyme_seeds",
+        "average": 2.5
+      },
+      {
+        "item": "amulet_of_ranged",
+        "average": 0.5
+      }
+    ]
+  },
+  "steel_knight": {
+    "location": "Castle of Kings",
+    "ttk": 1.0,
+    "combat_level": 100,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 5.5
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "steel_boots",
+        "average": 0.1
+      },
+      {
+        "item": "steel_helmet",
+        "average": 0.1
+      },
+      {
+        "item": "steel_shield",
+        "average": 0.1
+      },
+      {
+        "item": "steel_sword",
+        "average": 0.1
+      },
+      {
+        "item": "steel_scimitar",
+        "average": 0.1
+      },
+      {
+        "item": "steel_platelegs",
+        "average": 0.1
+      },
+      {
+        "item": "steel_platebody",
+        "average": 0.1
+      }
+    ]
+  },
+  "black_knight": {
+    "location": "Castle of Kings",
+    "ttk": 30.0,
+    "combat_level": 142,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 30.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "black_boots",
+        "average": 0.1
+      },
+      {
+        "item": "black_helmet",
+        "average": 0.1
+      },
+      {
+        "item": "black_dagger",
+        "average": 0.1
+      },
+      {
+        "item": "black_shield",
+        "average": 0.1
+      },
+      {
+        "item": "black_sword",
+        "average": 0.1
+      },
+      {
+        "item": "black_battleaxe",
+        "average": 0.1
+      },
+      {
+        "item": "black_2h_sword",
+        "average": 0.1
+      },
+      {
+        "item": "black_scimitar",
+        "average": 0.1
+      },
+      {
+        "item": "black_platelegs",
+        "average": 0.1
+      },
+      {
+        "item": "black_platebody",
+        "average": 0.1
+      }
+    ]
+  },
+  "zombie": {
+    "location": "Graveyard",
+    "ttk": 30.0,
+    "combat_level": 20,
+    "drops": [
+      {
+        "item": "gp",
+        "average": 50.0
+      },
+      {
+        "item": "bones",
+        "average": 1.0
+      },
+      {
+        "item": "garum_seeds",
+        "average": 1.5
+      },
+      {
+        "item": "iron_platebody",
+        "average": 0.1
+      },
+      {
+        "item": "iron_boots",
+        "average": 0.1
+      },
+      {
+        "item": "steel_platebody",
+        "average": 0.1
+      },
+      {
+        "item": "steel_boots",
+        "average": 0.1
+      }
+    ]
+  }
+}
